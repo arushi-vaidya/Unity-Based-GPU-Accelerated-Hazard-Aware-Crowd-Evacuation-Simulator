@@ -1,0 +1,12 @@
+{
+  "backend": "cuda",
+  "scene": "room",
+  "agent_counts": [400],
+  "variants": ["brute", "sorted_grid", "counting_grid"],
+  "density_regimes": ["uniform", "packed"],
+  "seeds": [101, 203, 307],
+  "warmup_steps": 100,
+  "measured_steps": 200,
+  "timestep_seconds": 0.005,
+  "note": "CUDA force-kernel smoke configuration; run only on a compatible NVIDIA host and do not treat as full evacuation dynamics."
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evacuation experiment metadata",
+  "type": "object",
+  "required": ["schema", "timestamp_utc", "backend", "config", "executable", "machine", "system", "architecture", "rows", "status"],
+  "properties": {
+    "schema": {"const": "evacuation-run-metadata-v1"},
+    "timestamp_utc": {"type": "string", "format": "date-time"},
+    "backend": {"enum": ["cpu_reference", "cuda"]},
+    "config": {"type": "string"},
+    "executable": {"type": "string"},
+    "output": {"type": "string"},
+    "machine": {"type": "string"},
+    "system": {"type": "string"},
+    "architecture": {"type": "string"},
+    "python": {"type": "string"},
+    "compiler": {"type": ["string", "null"]},
+    "cmake": {"type": ["string", "null"]},
+    "nvcc": {"type": ["string", "null"]},
+    "nvidia_smi": {"type": ["string", "null"]},
+    "git_root_detected": {"type": ["string", "null"]},
+    "project_git_root": {"type": ["string", "null"]},
+    "git_commit": {"type": ["string", "null"]},
+    "rows": {"type": "integer", "minimum": 0},
+    "status": {"enum": ["measured", "failed"]}
+  }
+}

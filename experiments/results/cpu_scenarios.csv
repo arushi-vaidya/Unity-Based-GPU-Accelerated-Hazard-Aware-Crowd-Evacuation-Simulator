@@ -1,0 +1,5 @@
+experiment,case,scene,variant,agents,steps,event_step,event,mean_step_ms,evacuated,alive,unreachable,hazard_exposed_agents,hazard_updates,route_updates,hazard_exposure_seconds,route_latency_steps,route_updates_before_event,route_updates_after_event,baseline_step_ms,hazard_step_ms,overhead_step_ms,overhead_fraction
+E6,fire_off,block,counting_grid,400,400,0,fire_off,0.106296,6,394,0,0,0,2,0,-1,0,0,0.106296,0.106296,0,0
+E6,fire_on,block,counting_grid,400,400,0,fire_on,0.101322,6,394,0,0,7,9,2.155,-1,0,0,0.101322,0.101322,0,0
+E7,close_exit_0,block,counting_grid,400,400,133,close_exit_0,0.0947731,4,396,0,0,0,3,0,0,2,3,0.0947731,0.0947731,0,0
+E8,fire_flow_overhead,block,counting_grid,400,400,0,fire_on_minus_fire_off,0.00655719,6,394,0,0,7,7,2.155,-1,0,0,0.095517,0.102074,0.00655719,0.0686495

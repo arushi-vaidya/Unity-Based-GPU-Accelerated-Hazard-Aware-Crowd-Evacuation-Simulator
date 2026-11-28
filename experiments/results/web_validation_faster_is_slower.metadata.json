@@ -1,0 +1,52 @@
+{
+  "name": "web_validation_faster_is_slower",
+  "status": "measured",
+  "backend": "web_cpu (Node.js, src/sim/engine.js)",
+  "recorded_at": "2026-11-26T07:01:14.182Z",
+  "git_commit": null,
+  "quick": false,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "os_release": "25.6.0",
+    "cpu": "Apple M2",
+    "cores": 8,
+    "node": "v24.5.0"
+  },
+  "params": {
+    "mass": 80,
+    "tau": 0.5,
+    "A": 2000,
+    "B": 0.08,
+    "k": 120000,
+    "kappa": 240000,
+    "radiusMin": 0.25,
+    "radiusMax": 0.35,
+    "v0": 1.3,
+    "v0Spread": 0.1,
+    "cutoff": 1,
+    "dt": 0.005,
+    "speedClampFactor": 2,
+    "routeClearance": 0.2,
+    "dangerRadius": 2,
+    "dangerCost": 6,
+    "smokeCost": 4,
+    "hazardInterval": 0.25,
+    "flowInterval": 0.5,
+    "fireSpreadP": 0.03,
+    "fireLifetime": 40,
+    "smokeDiffusion": 0.25,
+    "smokeEmission": 0.8,
+    "smokeDecay": 0.02,
+    "smokeSpeedFloor": 0.2,
+    "maxStepsPerFrame": 8
+  },
+  "rows": 30
+}

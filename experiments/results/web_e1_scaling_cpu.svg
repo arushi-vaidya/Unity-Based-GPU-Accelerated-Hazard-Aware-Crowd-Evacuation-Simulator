@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="540" viewBox="0 0 880 540" font-family="system-ui, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="86" y="30" font-size="18" font-weight="600" fill="#1d2b30">E1 step time vs agents - JS CPU reference (single thread)</text>
+<line x1="86" x2="690" y1="468" y2="468" stroke="#e8eeef"/><text x="78" y="472" font-size="12" text-anchor="end" fill="#55656b">0.13</text>
+<line x1="86" x2="690" y1="385.6" y2="385.6" stroke="#e8eeef"/><text x="78" y="389.6" font-size="12" text-anchor="end" fill="#55656b">0.54</text>
+<line x1="86" x2="690" y1="303.2" y2="303.2" stroke="#e8eeef"/><text x="78" y="307.2" font-size="12" text-anchor="end" fill="#55656b">2.33</text>
+<line x1="86" x2="690" y1="220.8" y2="220.8" stroke="#e8eeef"/><text x="78" y="224.8" font-size="12" text-anchor="end" fill="#55656b">9.98</text>
+<line x1="86" x2="690" y1="138.39999999999998" y2="138.39999999999998" stroke="#e8eeef"/><text x="78" y="142.39999999999998" font-size="12" text-anchor="end" fill="#55656b">42.8</text>
+<line x1="86" x2="690" y1="56" y2="56" stroke="#e8eeef"/><text x="78" y="60" font-size="12" text-anchor="end" fill="#55656b">184</text>
+<line x1="86" x2="86" y1="56" y2="468" stroke="#f1f4f5"/><text x="86" y="486" font-size="12" text-anchor="middle" fill="#55656b">500</text>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="56" y2="468" stroke="#f1f4f5"/><text x="203.34292035544024" y="486" font-size="12" text-anchor="middle" fill="#55656b">1000</text>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="56" y2="468" stroke="#f1f4f5"/><text x="320.6858407108805" y="486" font-size="12" text-anchor="middle" fill="#55656b">2000</text>
+<line x1="475.804743864867" x2="475.804743864867" y1="56" y2="468" stroke="#f1f4f5"/><text x="475.804743864867" y="486" font-size="12" text-anchor="middle" fill="#55656b">5000</text>
+<line x1="593.1476642203073" x2="593.1476642203073" y1="56" y2="468" stroke="#f1f4f5"/><text x="593.1476642203073" y="486" font-size="12" text-anchor="middle" fill="#55656b">10000</text>
+<line x1="689.9904461158992" x2="689.9904461158992" y1="56" y2="468" stroke="#f1f4f5"/><text x="689.9904461158992" y="486" font-size="12" text-anchor="middle" fill="#55656b">17719</text>
+<line x1="690" x2="690" y1="56" y2="468" stroke="#f1f4f5"/><text x="690" y="486" font-size="12" text-anchor="middle" fill="#55656b">17720</text>
+<rect x="86" y="56" width="604" height="412" fill="none" stroke="#9aa9ae"/>
+<line x1="86" x2="690" y1="191.6853339410883" y2="191.6853339410883" stroke="#c0392b" stroke-dasharray="6 4"/><text x="686" y="186.6853339410883" font-size="12" text-anchor="end" fill="#c0392b">16.7 ms (60 FPS)</text>
+<line x1="86" x2="690" y1="214.80016294020595" y2="214.80016294020595" stroke="#c0392b" stroke-dasharray="6 4"/><text x="686" y="209.80016294020595" font-size="12" text-anchor="end" fill="#c0392b">11.1 ms (90 FPS)</text>
+<polyline fill="none" stroke="#137f78" stroke-width="2.4" points="86.0,335.4 203.3,258.5 320.7,183.9 475.8,79.5"/>
+<line x1="86" x2="86" y1="336.5742293459607" y2="334.2874498529919" stroke="#137f78" stroke-width="1.4"/>
+<circle cx="86.0" cy="335.4" r="3.6" fill="#137f78"/>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="260.8040132403336" y2="256.36749199581845" stroke="#137f78" stroke-width="1.4"/>
+<circle cx="203.3" cy="258.5" r="3.6" fill="#137f78"/>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="184.3762562812325" y2="183.4933780247274" stroke="#137f78" stroke-width="1.4"/>
+<circle cx="320.7" cy="183.9" r="3.6" fill="#137f78"/>
+<line x1="475.804743864867" x2="475.804743864867" y1="80.31157974607942" y2="78.71245670313613" stroke="#137f78" stroke-width="1.4"/>
+<circle cx="475.8" cy="79.5" r="3.6" fill="#137f78"/>
+<rect x="708" y="64" width="14" height="14" fill="#137f78"/><text x="728" y="76" font-size="13" fill="#24353b">brute uniform</text>
+<polyline fill="none" stroke="#d8584f" stroke-width="2.4" points="86.0,327.7 203.3,249.0 320.7,180.5 475.8,78.6"/>
+<line x1="86" x2="86" y1="328.73012413815434" y2="326.73889516814086" stroke="#d8584f" stroke-width="1.4"/>
+<circle cx="86.0" cy="327.7" r="3.6" fill="#d8584f"/>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="261.1407278323925" y2="238.95386822244822" stroke="#d8584f" stroke-width="1.4"/>
+<circle cx="203.3" cy="249.0" r="3.6" fill="#d8584f"/>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="181.76623601006048" y2="179.27609420368935" stroke="#d8584f" stroke-width="1.4"/>
+<circle cx="320.7" cy="180.5" r="3.6" fill="#d8584f"/>
+<line x1="475.804743864867" x2="475.804743864867" y1="79.17930592730153" y2="78.07142857142861" stroke="#d8584f" stroke-width="1.4"/>
+<circle cx="475.8" cy="78.6" r="3.6" fill="#d8584f"/>
+<rect x="708" y="88" width="14" height="14" fill="#d8584f"/><text x="728" y="100" font-size="13" fill="#24353b">brute packed</text>
+<polyline fill="none" stroke="#536dfe" stroke-width="2.4" points="86.0,436.6 203.3,394.5 320.7,344.6 475.8,278.6 593.1,223.9 690.0,181.0 690.0,178.9"/>
+<line x1="86" x2="86" y1="445.92857142857144" y2="428.63255483969044" stroke="#536dfe" stroke-width="1.4"/>
+<circle cx="86.0" cy="436.6" r="3.6" fill="#536dfe"/>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="405.36464003705845" y2="385.41773004109734" stroke="#536dfe" stroke-width="1.4"/>
+<circle cx="203.3" cy="394.5" r="3.6" fill="#536dfe"/>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="358.569673057142" y2="333.4405451565772" stroke="#536dfe" stroke-width="1.4"/>
+<circle cx="320.7" cy="344.6" r="3.6" fill="#536dfe"/>
+<line x1="475.804743864867" x2="475.804743864867" y1="283.3641585156713" y2="274.2421003456492" stroke="#536dfe" stroke-width="1.4"/>
+<circle cx="475.8" cy="278.6" r="3.6" fill="#536dfe"/>
+<line x1="593.1476642203073" x2="593.1476642203073" y1="225.2903083952531" y2="222.46307508744664" stroke="#536dfe" stroke-width="1.4"/>
+<circle cx="593.1" cy="223.9" r="3.6" fill="#536dfe"/>
+<line x1="689.9904461158992" x2="689.9904461158992" y1="181.05776341141006" y2="181.0051298657848" stroke="#536dfe" stroke-width="1.4"/>
+<circle cx="690.0" cy="181.0" r="3.6" fill="#536dfe"/>
+<circle cx="690.0" cy="178.9" r="3.6" fill="#536dfe"/>
+<rect x="708" y="112" width="14" height="14" fill="#536dfe"/><text x="728" y="124" font-size="13" fill="#24353b">sorted_grid uniform</text>
+<polyline fill="none" stroke="#f0a202" stroke-width="2.4" points="86.0,387.9 203.3,351.0 320.7,309.5 475.8,255.1 593.1,217.1 690.0,183.4 690.0,183.3"/>
+<line x1="86" x2="86" y1="397.48400201747995" y2="379.7474219388224" stroke="#f0a202" stroke-width="1.4"/>
+<circle cx="86.0" cy="387.9" r="3.6" fill="#f0a202"/>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="351.71883851991015" y2="350.2176399398186" stroke="#f0a202" stroke-width="1.4"/>
+<circle cx="203.3" cy="351.0" r="3.6" fill="#f0a202"/>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="310.8763054481535" y2="308.08447214581815" stroke="#f0a202" stroke-width="1.4"/>
+<circle cx="320.7" cy="309.5" r="3.6" fill="#f0a202"/>
+<line x1="475.804743864867" x2="475.804743864867" y1="255.40211484209482" y2="254.7456612359258" stroke="#f0a202" stroke-width="1.4"/>
+<circle cx="475.8" cy="255.1" r="3.6" fill="#f0a202"/>
+<line x1="593.1476642203073" x2="593.1476642203073" y1="218.47052349405695" y2="215.78725868360644" stroke="#f0a202" stroke-width="1.4"/>
+<circle cx="593.1" cy="217.1" r="3.6" fill="#f0a202"/>
+<line x1="689.9904461158992" x2="689.9904461158992" y1="184.93782085233863" y2="181.97283695855606" stroke="#f0a202" stroke-width="1.4"/>
+<circle cx="690.0" cy="183.4" r="3.6" fill="#f0a202"/>
+<circle cx="690.0" cy="183.3" r="3.6" fill="#f0a202"/>
+<rect x="708" y="136" width="14" height="14" fill="#f0a202"/><text x="728" y="148" font-size="13" fill="#24353b">sorted_grid packed</text>
+<polyline fill="none" stroke="#7b1fa2" stroke-width="2.4" points="86.0,433.8 203.3,399.5 320.7,358.7 475.8,290.6 593.1,243.0 690.0,204.2 690.0,202.0"/>
+<line x1="86" x2="86" y1="443.0118297907844" y2="425.904002829858" stroke="#7b1fa2" stroke-width="1.4"/>
+<circle cx="86.0" cy="433.8" r="3.6" fill="#7b1fa2"/>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="411.0065995064231" y2="389.87412654075104" stroke="#7b1fa2" stroke-width="1.4"/>
+<circle cx="203.3" cy="399.5" r="3.6" fill="#7b1fa2"/>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="370.0377838315136" y2="349.2309362020412" stroke="#7b1fa2" stroke-width="1.4"/>
+<circle cx="320.7" cy="358.7" r="3.6" fill="#7b1fa2"/>
+<line x1="475.804743864867" x2="475.804743864867" y1="291.7378832272997" y2="289.4518553908145" stroke="#7b1fa2" stroke-width="1.4"/>
+<circle cx="475.8" cy="290.6" r="3.6" fill="#7b1fa2"/>
+<line x1="593.1476642203073" x2="593.1476642203073" y1="244.929708257659" y2="241.1387983238487" stroke="#7b1fa2" stroke-width="1.4"/>
+<circle cx="593.1" cy="243.0" r="3.6" fill="#7b1fa2"/>
+<line x1="689.9904461158992" x2="689.9904461158992" y1="204.6679266235181" y2="203.7411487610753" stroke="#7b1fa2" stroke-width="1.4"/>
+<circle cx="690.0" cy="204.2" r="3.6" fill="#7b1fa2"/>
+<circle cx="690.0" cy="202.0" r="3.6" fill="#7b1fa2"/>
+<rect x="708" y="160" width="14" height="14" fill="#7b1fa2"/><text x="728" y="172" font-size="13" fill="#24353b">counting_grid uniform</text>
+<polyline fill="none" stroke="#00838f" stroke-width="2.4" points="86.0,398.1 203.3,367.2 320.7,327.2 475.8,270.6 593.1,237.5 690.0,204.5 690.0,204.9"/>
+<line x1="86" x2="86" y1="410.0204755844926" y2="388.24114575570076" stroke="#00838f" stroke-width="1.4"/>
+<circle cx="86.0" cy="398.1" r="3.6" fill="#00838f"/>
+<line x1="203.34292035544024" x2="203.34292035544024" y1="368.1382124349311" y2="366.3127854484619" stroke="#00838f" stroke-width="1.4"/>
+<circle cx="203.3" cy="367.2" r="3.6" fill="#00838f"/>
+<line x1="320.6858407108805" x2="320.6858407108805" y1="328.89593786511267" y2="325.5626365210718" stroke="#00838f" stroke-width="1.4"/>
+<circle cx="320.7" cy="327.2" r="3.6" fill="#00838f"/>
+<line x1="475.804743864867" x2="475.804743864867" y1="279.0970438268383" y2="263.19596125072485" stroke="#00838f" stroke-width="1.4"/>
+<circle cx="475.8" cy="270.6" r="3.6" fill="#00838f"/>
+<line x1="593.1476642203073" x2="593.1476642203073" y1="238.5952252284564" y2="236.51686584897917" stroke="#00838f" stroke-width="1.4"/>
+<circle cx="593.1" cy="237.5" r="3.6" fill="#00838f"/>
+<line x1="689.9904461158992" x2="689.9904461158992" y1="205.76596417485774" y2="203.22503592765986" stroke="#00838f" stroke-width="1.4"/>
+<circle cx="690.0" cy="204.5" r="3.6" fill="#00838f"/>
+<circle cx="690.0" cy="204.9" r="3.6" fill="#00838f"/>
+<rect x="708" y="184" width="14" height="14" fill="#00838f"/><text x="728" y="196" font-size="13" fill="#24353b">counting_grid packed</text>
+<text x="388" y="518" font-size="14" text-anchor="middle" fill="#24353b">agents N</text>
+<text transform="translate(22 262) rotate(-90)" font-size="14" text-anchor="middle" fill="#24353b">step time (ms)</text>
+<text x="86" y="536" font-size="11" fill="#7a8a90">Apple M2; dt = 0.005 s so real time needs 200 steps/s</text>
+</svg>

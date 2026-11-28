@@ -1,0 +1,11 @@
+{
+  "backend": "cuda",
+  "mode": "nsight_compute",
+  "scene": "room",
+  "agents": 400,
+  "variant": "counting_grid",
+  "warmup": 100,
+  "samples": 200,
+  "metrics": ["sm__throughput.avg.pct_of_peak_sustained_elapsed", "smsp__sass_average_branch_targets_threads_uniform.pct", "dram__throughput.avg.pct_of_peak_sustained_elapsed"],
+  "note": "Run only on a configured NVIDIA host with ncu; preserve the raw Nsight CSV."
+}

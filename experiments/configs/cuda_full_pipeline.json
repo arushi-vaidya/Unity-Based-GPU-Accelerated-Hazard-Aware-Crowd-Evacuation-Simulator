@@ -1,0 +1,11 @@
+{
+  "backend": "cuda",
+  "mode": "full_pipeline",
+  "scene": "block",
+  "agent_counts": [400],
+  "variants": ["brute", "sorted_grid", "counting_grid"],
+  "seeds": [901],
+  "steps": 400,
+  "warmup_steps": 50,
+  "note": "Full device-state pipeline. Requires native/build/cuda/evac_cuda_pipeline on a compatible NVIDIA host."
+}

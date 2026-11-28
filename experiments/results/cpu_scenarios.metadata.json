@@ -1,0 +1,18 @@
+{
+  "schema": "evacuation-artifact-metadata-v1",
+  "timestamp_utc": "2026-10-24T07:05:21.867572+00:00",
+  "config": "/Users/animesh/EL 7/experiments/configs/cpu_scenarios.json",
+  "executable": "/Users/animesh/EL 7/native/build/cpu-manual/evac_scenarios",
+  "output": "/Users/animesh/EL 7/experiments/results/cpu_scenarios.csv",
+  "machine": "Animeshs-MacBook-Air.local",
+  "system": "macOS-27.0.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "cmake": null,
+  "nvcc": null,
+  "nvidia_smi": null,
+  "git_root_detected": "/Users/animesh",
+  "project_git_root": null,
+  "git_commit": null,
+  "status": "measured"
+}

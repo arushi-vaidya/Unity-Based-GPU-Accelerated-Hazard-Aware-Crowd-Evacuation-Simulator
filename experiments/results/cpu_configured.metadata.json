@@ -1,0 +1,21 @@
+{
+  "schema": "evacuation-run-metadata-v1",
+  "timestamp_utc": "2026-10-24T06:27:06.208933+00:00",
+  "backend": "cpu_reference",
+  "config": "/Users/animesh/EL 7/experiments/configs/cpu_smoke.json",
+  "executable": "/Users/animesh/EL 7/native/build/cpu-manual/evac_cli",
+  "output": "/Users/animesh/EL 7/experiments/results/cpu_configured.csv",
+  "machine": "Animeshs-MacBook-Air.local",
+  "system": "macOS-27.0.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.10.2",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "cmake": null,
+  "nvcc": null,
+  "nvidia_smi": null,
+  "git_root_detected": "/Users/animesh",
+  "project_git_root": null,
+  "git_commit": null,
+  "rows": 54,
+  "status": "measured"
+}

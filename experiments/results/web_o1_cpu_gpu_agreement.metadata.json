@@ -1,0 +1,30 @@
+{
+  "name": "web_o1_cpu_gpu_agreement",
+  "status": "measured",
+  "recorded_at": "2026-11-26T07:12:43.047Z",
+  "rows": 40,
+  "git_commit": null,
+  "experiment": "O1",
+  "summary": [
+    {
+      "scene": "A",
+      "gpuMean": 115.04149780273437,
+      "gpuSd": 4.472914455482671,
+      "cpuMean": 114.882999999968,
+      "cpuSd": 5.623777990713303,
+      "diffPct": 0.1379645402421651,
+      "pass": true,
+      "n": 10
+    },
+    {
+      "scene": "B",
+      "gpuMean": 63.20649871826172,
+      "gpuSd": 3.4040902274708738,
+      "cpuMean": 62.297500000012846,
+      "cpuSd": 2.630908429928008,
+      "diffPct": 1.4591255158693153,
+      "pass": true,
+      "n": 10
+    }
+  ]
+}

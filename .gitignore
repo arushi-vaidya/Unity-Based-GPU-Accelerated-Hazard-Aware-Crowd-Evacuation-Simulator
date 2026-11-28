@@ -1,0 +1,35 @@
+node_modules/
+/dist/
+/data/runs.json
+.DS_Store
+__pycache__/
+*.py[cod]
+/native/build/
+/experiments/results/*.tmp
+
+# Local development and generated output
+npm-debug.log*
+/data/scenes/*.log.txt
+/data/scenes/*.png
+
+# Unity generated state (keep Assets, Packages, ProjectSettings, and all .meta files)
+/CrowdEvacuationVR/[Ll]ibrary/
+/CrowdEvacuationVR/[Tt]emp/
+/CrowdEvacuationVR/[Oo]bj/
+/CrowdEvacuationVR/[Ll]ogs/
+/CrowdEvacuationVR/[Uu]ser[Ss]ettings/
+/CrowdEvacuationVR/[Mm]emory[Cc]aptures/
+/CrowdEvacuationVR/[Rr]ecordings/
+/CrowdEvacuationVR/[Bb]uild/
+/CrowdEvacuationVR/[Bb]uilds/
+/CrowdEvacuationVR/[Ee]xported[Oo]bj/
+/CrowdEvacuationVR/UIElementsSchema/
+/CrowdEvacuationVR/.vs/
+/CrowdEvacuationVR/*.csproj
+/CrowdEvacuationVR/*.sln
+/CrowdEvacuationVR/*.suo
+/CrowdEvacuationVR/*.user
+/CrowdEvacuationVR/*.pidb
+/CrowdEvacuationVR/*.booproj
+/CrowdEvacuationVR/*.svclog
+/CrowdEvacuationVR/*.pdb

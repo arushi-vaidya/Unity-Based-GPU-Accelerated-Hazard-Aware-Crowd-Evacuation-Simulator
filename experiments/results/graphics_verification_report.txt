@@ -1,0 +1,5 @@
+Hazard-Aware Evacuation graphics verification
+root=/Users/animesh/EL 7
+FAIL dependency cmake is missing
+SKIP desktop OpenGL build, CUDA/OpenGL interop, and OpenXR graphics build
+verification_exit=2

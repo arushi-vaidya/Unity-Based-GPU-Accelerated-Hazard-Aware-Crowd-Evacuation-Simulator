@@ -1,0 +1,41 @@
+scene,seed,agents,backend,evacuation_time_s,completed,gpu
+A,1,200,webgpu,115.40499877929688,true,apple metal-3
+A,2,200,webgpu,109.80500030517578,true,apple metal-3
+A,3,200,webgpu,118.06499481201172,true,apple metal-3
+A,4,200,webgpu,108.65999603271484,true,apple metal-3
+A,5,200,webgpu,115.76499938964844,true,apple metal-3
+A,6,200,webgpu,109.62999725341797,true,apple metal-3
+A,7,200,webgpu,116.75499725341797,true,apple metal-3
+A,8,200,webgpu,118.04000091552734,true,apple metal-3
+A,9,200,webgpu,115.45499420166016,true,apple metal-3
+A,10,200,webgpu,122.83499908447266,true,apple metal-3
+A,1,200,web_cpu,122.75999999996084,true,
+A,2,200,web_cpu,106.81999999997534,true,
+A,3,200,web_cpu,117.8599999999653,true,
+A,4,200,web_cpu,117.70499999996544,true,
+A,5,200,web_cpu,105.23999999997677,true,
+A,6,200,web_cpu,114.56999999996829,true,
+A,7,200,web_cpu,115.69999999996726,true,
+A,8,200,web_cpu,120.42499999996296,true,
+A,9,200,web_cpu,111.20499999997135,true,
+A,10,200,web_cpu,116.54499999996649,true,
+B,1,500,webgpu,60.42499923706055,true,apple metal-3
+B,2,500,webgpu,60.95499801635742,true,apple metal-3
+B,3,500,webgpu,69.6199951171875,true,apple metal-3
+B,4,500,webgpu,61.51499938964844,true,apple metal-3
+B,5,500,webgpu,67.56999969482422,true,apple metal-3
+B,6,500,webgpu,63.55500030517578,true,apple metal-3
+B,7,500,webgpu,62.79999923706055,true,apple metal-3
+B,8,500,webgpu,61.11499786376953,true,apple metal-3
+B,9,500,webgpu,58.939998626708984,true,apple metal-3
+B,10,500,webgpu,65.56999969482422,true,apple metal-3
+B,1,500,web_cpu,60.765000000012634,true,
+B,2,500,web_cpu,68.09000000001056,true,
+B,3,500,web_cpu,63.2400000000139,true,
+B,4,500,web_cpu,59.37500000001192,true,
+B,5,500,web_cpu,63.60500000001409,true,
+B,6,500,web_cpu,60.93500000001272,true,
+B,7,500,web_cpu,63.45000000001401,true,
+B,8,500,web_cpu,61.705000000013115,true,
+B,9,500,web_cpu,58.92500000001169,true,
+B,10,500,web_cpu,62.88500000001372,true,

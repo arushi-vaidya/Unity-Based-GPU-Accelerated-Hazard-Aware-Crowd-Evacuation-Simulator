@@ -1,0 +1,66 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "native-cpu",
+      "displayName": "Native CPU reference",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/native/build/cpu",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "EVAC_ENABLE_CUDA": "OFF",
+        "EVAC_ENABLE_OPENMP": "ON",
+        "EVAC_BUILD_TESTS": "ON"
+      }
+    },
+    {
+      "name": "native-cuda",
+      "displayName": "Native CUDA headless target",
+      "inherits": "native-cpu",
+      "binaryDir": "${sourceDir}/native/build/cuda",
+      "cacheVariables": {
+        "EVAC_ENABLE_CUDA": "ON"
+      }
+    },
+    {
+      "name": "native-desktop-gl",
+      "displayName": "Native desktop OpenGL fallback",
+      "inherits": "native-cpu",
+      "binaryDir": "${sourceDir}/native/build/desktop-gl",
+      "cacheVariables": {
+        "EVAC_ENABLE_OPENGL": "ON"
+      }
+    },
+    {
+      "name": "native-openxr-probe",
+      "displayName": "Native OpenXR capability probe",
+      "inherits": "native-cpu",
+      "binaryDir": "${sourceDir}/native/build/openxr-probe",
+      "cacheVariables": {
+        "EVAC_ENABLE_OPENXR": "ON"
+      }
+    },
+    {
+      "name": "native-openxr-gl",
+      "displayName": "Native OpenXR OpenGL stereo renderer",
+      "inherits": "native-desktop-gl",
+      "binaryDir": "${sourceDir}/native/build/openxr-gl",
+      "cacheVariables": {
+        "EVAC_ENABLE_OPENXR": "ON",
+        "EVAC_ENABLE_OPENXR_GRAPHICS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "native-cpu", "configurePreset": "native-cpu" },
+    { "name": "native-cuda", "configurePreset": "native-cuda" },
+    { "name": "native-desktop-gl", "configurePreset": "native-desktop-gl" },
+    { "name": "native-openxr-probe", "configurePreset": "native-openxr-probe" },
+    { "name": "native-openxr-gl", "configurePreset": "native-openxr-gl" }
+  ],
+  "testPresets": [
+    { "name": "native-cpu", "configurePreset": "native-cpu", "output": { "outputOnFailure": true } },
+    { "name": "native-cuda", "configurePreset": "native-cuda", "output": { "outputOnFailure": true } }
+  ]
+}

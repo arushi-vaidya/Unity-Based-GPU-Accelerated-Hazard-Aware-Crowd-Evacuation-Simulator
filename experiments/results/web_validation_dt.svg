@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="540" viewBox="0 0 880 540" font-family="system-ui, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="86" y="30" font-size="18" font-weight="600" fill="#1d2b30">Time-step sensitivity (Scene A, 1.2 m door)</text>
+<line x1="86" x2="690" y1="468" y2="468" stroke="#e8eeef"/><text x="78" y="472" font-size="12" text-anchor="end" fill="#55656b">0</text>
+<line x1="86" x2="690" y1="385.6" y2="385.6" stroke="#e8eeef"/><text x="78" y="389.6" font-size="12" text-anchor="end" fill="#55656b">29.3</text>
+<line x1="86" x2="690" y1="303.2" y2="303.2" stroke="#e8eeef"/><text x="78" y="307.2" font-size="12" text-anchor="end" fill="#55656b">58.6</text>
+<line x1="86" x2="690" y1="220.8" y2="220.8" stroke="#e8eeef"/><text x="78" y="224.8" font-size="12" text-anchor="end" fill="#55656b">87.8</text>
+<line x1="86" x2="690" y1="138.39999999999998" y2="138.39999999999998" stroke="#e8eeef"/><text x="78" y="142.39999999999998" font-size="12" text-anchor="end" fill="#55656b">117</text>
+<line x1="86" x2="690" y1="56" y2="56" stroke="#e8eeef"/><text x="78" y="60" font-size="12" text-anchor="end" fill="#55656b">146</text>
+<line x1="86" x2="86" y1="56" y2="468" stroke="#f1f4f5"/><text x="86" y="486" font-size="12" text-anchor="middle" fill="#55656b">2.50</text>
+<line x1="206.8" x2="206.8" y1="56" y2="468" stroke="#f1f4f5"/><text x="206.8" y="486" font-size="12" text-anchor="middle" fill="#55656b">4.00</text>
+<line x1="327.6" x2="327.6" y1="56" y2="468" stroke="#f1f4f5"/><text x="327.6" y="486" font-size="12" text-anchor="middle" fill="#55656b">5.50</text>
+<line x1="448.4" x2="448.4" y1="56" y2="468" stroke="#f1f4f5"/><text x="448.4" y="486" font-size="12" text-anchor="middle" fill="#55656b">7.00</text>
+<line x1="569.2" x2="569.2" y1="56" y2="468" stroke="#f1f4f5"/><text x="569.2" y="486" font-size="12" text-anchor="middle" fill="#55656b">8.50</text>
+<line x1="690" x2="690" y1="56" y2="468" stroke="#f1f4f5"/><text x="690" y="486" font-size="12" text-anchor="middle" fill="#55656b">10.0</text>
+<rect x="86" y="56" width="604" height="412" fill="none" stroke="#9aa9ae"/>
+<polyline fill="none" stroke="#137f78" stroke-width="2.4" points="86.0,79.3 287.3,80.9 690.0,84.1"/>
+<circle cx="86.0" cy="79.3" r="3.6" fill="#137f78"/>
+<circle cx="287.3" cy="80.9" r="3.6" fill="#137f78"/>
+<circle cx="690.0" cy="84.1" r="3.6" fill="#137f78"/>
+<rect x="708" y="64" width="14" height="14" fill="#137f78"/><text x="728" y="76" font-size="13" fill="#24353b">mean evacuation time</text>
+<text x="388" y="518" font-size="14" text-anchor="middle" fill="#24353b">dt (ms)</text>
+<text transform="translate(22 262) rotate(-90)" font-size="14" text-anchor="middle" fill="#24353b">evacuation time (s)</text>
+</svg>

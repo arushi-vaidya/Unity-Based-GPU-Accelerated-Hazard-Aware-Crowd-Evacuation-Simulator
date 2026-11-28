@@ -1,0 +1,8 @@
+{
+  "name": "web_o7_route_latency_gpu",
+  "status": "measured",
+  "recorded_at": "2026-11-26T07:12:15.645Z",
+  "rows": 4,
+  "git_commit": null,
+  "experiment": "O7"
+}

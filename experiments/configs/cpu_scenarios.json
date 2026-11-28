@@ -1,0 +1,10 @@
+{
+  "backend": "cpu_reference",
+  "scene": "block",
+  "agent_counts": [400],
+  "variants": ["counting_grid"],
+  "scenario_experiments": ["E6", "E7", "E8"],
+  "steps": 400,
+  "seed": 3103,
+  "note": "Deterministic CPU scenario plumbing. Results are not CUDA, OpenGL, VR, or research acceptance measurements."
+}

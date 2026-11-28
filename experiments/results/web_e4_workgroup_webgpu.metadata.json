@@ -1,0 +1,9 @@
+{
+  "name": "web_e4_workgroup_webgpu",
+  "status": "measured",
+  "recorded_at": "2026-11-26T07:11:47.195Z",
+  "rows": 8,
+  "git_commit": null,
+  "experiment": "E4 block size",
+  "gpu": "apple metal-3"
+}

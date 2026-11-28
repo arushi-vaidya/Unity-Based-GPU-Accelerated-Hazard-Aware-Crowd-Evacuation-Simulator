@@ -1,0 +1,9 @@
+{
+  "backend": "native_opengl",
+  "scene": "block",
+  "agents": 400,
+  "variant": "counting_grid",
+  "frames": 600,
+  "lods": ["full", "half"],
+  "note": "Run evac_desktop_gl on a configured display host with --frame-csv; no measurement is fabricated here."
+}

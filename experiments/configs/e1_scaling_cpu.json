@@ -1,0 +1,12 @@
+{
+  "backend": "cpu_reference",
+  "scene": "hall",
+  "agent_counts": [100, 500, 1000, 2500, 5000, 10000],
+  "variants": ["brute", "sorted_grid", "counting_grid"],
+  "density_regimes": ["uniform", "packed"],
+  "seeds": [101, 203, 307],
+  "warmup_steps": 20,
+  "measured_steps": 100,
+  "timestep_seconds": 0.005,
+  "note": "E1 configuration. Run on a machine with sufficient time and memory; the hall scene may cap the requested 10000 population at its available valid spawn cells; this is not a result file."
+}

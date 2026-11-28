@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="28" font-family="system-ui" font-size="20" fill="#24353b">CPU reference benchmark - not CUDA evidence</text>
+<line x1="90" y1="510" x2="930" y2="510" stroke="#465a60"/>
+<line x1="90" y1="55" x2="90" y2="510" stroke="#465a60"/>
+<line x1="90" y1="510.0" x2="930" y2="510.0" stroke="#e1e8e8"/>
+<text x="80" y="514.0" text-anchor="end" font-family="system-ui" font-size="12" fill="#53666b">0.00</text>
+<line x1="90" y1="396.2" x2="930" y2="396.2" stroke="#e1e8e8"/>
+<text x="80" y="400.2" text-anchor="end" font-family="system-ui" font-size="12" fill="#53666b">0.10</text>
+<line x1="90" y1="282.5" x2="930" y2="282.5" stroke="#e1e8e8"/>
+<text x="80" y="286.5" text-anchor="end" font-family="system-ui" font-size="12" fill="#53666b">0.19</text>
+<line x1="90" y1="168.8" x2="930" y2="168.8" stroke="#e1e8e8"/>
+<text x="80" y="172.8" text-anchor="end" font-family="system-ui" font-size="12" fill="#53666b">0.29</text>
+<line x1="90" y1="55.0" x2="930" y2="55.0" stroke="#e1e8e8"/>
+<text x="80" y="59.0" text-anchor="end" font-family="system-ui" font-size="12" fill="#53666b">0.39</text>
+<text x="510.0" y="575" text-anchor="middle" font-family="system-ui" font-size="14">Agents</text>
+<text x="20" y="282.5" transform="rotate(-90 20 282.5)" text-anchor="middle" font-family="system-ui" font-size="14">Mean step time (ms)</text>
+<polyline points="174.0,494.9 300.0,454.3 930.0,55.0" fill="none" stroke="#137f78" stroke-width="2.5"/>
+<circle cx="174.0" cy="494.9" r="3.5" fill="#137f78"/>
+<circle cx="300.0" cy="454.3" r="3.5" fill="#137f78"/>
+<circle cx="930.0" cy="55.0" r="3.5" fill="#137f78"/>
+<line x1="90" y1="534" x2="112" y2="534" stroke="#137f78" stroke-width="3"/>
+<text x="118" y="538" font-family="system-ui" font-size="12">brute / packed</text>
+<polyline points="174.0,487.1 300.0,447.9 930.0,252.1" fill="none" stroke="#d8584f" stroke-width="2.5"/>
+<circle cx="174.0" cy="487.1" r="3.5" fill="#d8584f"/>
+<circle cx="300.0" cy="447.9" r="3.5" fill="#d8584f"/>
+<circle cx="930.0" cy="252.1" r="3.5" fill="#d8584f"/>
+<line x1="375" y1="534" x2="397" y2="534" stroke="#d8584f" stroke-width="3"/>
+<text x="403" y="538" font-family="system-ui" font-size="12">counting_grid / packed</text>
+<polyline points="174.0,488.8 300.0,448.0 930.0,246.1" fill="none" stroke="#536dfe" stroke-width="2.5"/>
+<circle cx="174.0" cy="488.8" r="3.5" fill="#536dfe"/>
+<circle cx="300.0" cy="448.0" r="3.5" fill="#536dfe"/>
+<circle cx="930.0" cy="246.1" r="3.5" fill="#536dfe"/>
+<line x1="660" y1="534" x2="682" y2="534" stroke="#536dfe" stroke-width="3"/>
+<text x="688" y="538" font-family="system-ui" font-size="12">sorted_grid / packed</text>
+<polyline points="174.0,504.2 300.0,487.9 930.0,168.6" fill="none" stroke="#f0a202" stroke-width="2.5"/>
+<circle cx="174.0" cy="504.2" r="3.5" fill="#f0a202"/>
+<circle cx="300.0" cy="487.9" r="3.5" fill="#f0a202"/>
+<circle cx="930.0" cy="168.6" r="3.5" fill="#f0a202"/>
+<line x1="90" y1="554" x2="112" y2="554" stroke="#f0a202" stroke-width="3"/>
+<text x="118" y="558" font-family="system-ui" font-size="12">brute / uniform</text>
+<polyline points="174.0,499.8 300.0,489.9 930.0,376.9" fill="none" stroke="#7b1fa2" stroke-width="2.5"/>
+<circle cx="174.0" cy="499.8" r="3.5" fill="#7b1fa2"/>
+<circle cx="300.0" cy="489.9" r="3.5" fill="#7b1fa2"/>
+<circle cx="930.0" cy="376.9" r="3.5" fill="#7b1fa2"/>
+<line x1="375" y1="554" x2="397" y2="554" stroke="#7b1fa2" stroke-width="3"/>
+<text x="403" y="558" font-family="system-ui" font-size="12">counting_grid / uniform</text>
+<polyline points="174.0,501.5 300.0,490.7 930.0,368.0" fill="none" stroke="#00838f" stroke-width="2.5"/>
+<circle cx="174.0" cy="501.5" r="3.5" fill="#00838f"/>
+<circle cx="300.0" cy="490.7" r="3.5" fill="#00838f"/>
+<circle cx="930.0" cy="368.0" r="3.5" fill="#00838f"/>
+<line x1="660" y1="554" x2="682" y2="554" stroke="#00838f" stroke-width="3"/>
+<text x="688" y="558" font-family="system-ui" font-size="12">sorted_grid / uniform</text>
+</svg>

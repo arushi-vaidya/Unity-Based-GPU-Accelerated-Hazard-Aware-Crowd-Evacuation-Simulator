@@ -1,0 +1,13 @@
+Hazard-Aware Evacuation NVIDIA verification
+root=/Users/animesh/EL 7
+machine=Animeshs-MacBook-Air.local
+system=Darwin Animeshs-MacBook-Air.local 27.0.0 Darwin Kernel Version 27.0.0: Tue Aug 11 21:02:57 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T8132 arm64
+git_root=/Users/animesh
+git_commit=72e7cf8c42bd160b35225b43701cd962c4b6be57
+FAIL dependency cmake is missing
+PASS dependency c++=/usr/bin/c++
+FAIL dependency nvcc is missing
+FAIL dependency nvidia-smi is missing
+SKIP CUDA configure/build/tests/pipeline (required NVIDIA host dependencies are unavailable)
+SKIP GPU/OpenGL interop and headset validation (requires a matching graphics runtime)
+verification_exit=2

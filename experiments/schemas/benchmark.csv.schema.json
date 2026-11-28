@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evacuation benchmark row",
+  "type": "object",
+  "required": ["backend", "scene", "variant", "density", "agents", "seed", "warmup", "samples", "mean_step_ms", "std_step_ms", "evacuated", "indexing_valid"],
+  "properties": {
+    "backend": {"enum": ["cpu_reference", "cuda", "web_cpu", "webgpu"]},
+    "scene": {"type": "string"},
+    "variant": {"enum": ["brute", "sorted_grid", "counting_grid"]},
+    "density": {"enum": ["uniform", "packed"]},
+    "agents": {"type": "integer", "minimum": 0},
+    "seed": {"type": "integer", "minimum": 0},
+    "warmup": {"type": "integer", "minimum": 0},
+    "samples": {"type": "integer", "minimum": 1},
+    "mean_step_ms": {"type": "number", "minimum": 0},
+    "std_step_ms": {"type": "number", "minimum": 0},
+    "evacuated": {"type": "integer", "minimum": 0},
+    "indexing_valid": {"type": "boolean"}
+  }
+}
